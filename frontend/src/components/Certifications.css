@@ -1,0 +1,11 @@
+.certs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 20px;
+}
+
+.cert { padding: 24px; height: 100%; }
+.cert__badge { display: inline-block; padding: 3px 10px; border-radius: 999px; background: var(--accent-2); color: var(--bg); font-size: 12px; font-weight: 600; }
+.cert__date { font-size: 13px; color: var(--muted); }
+.cert__name { margin-top: 12px; font-size: 19px; font-weight: 600; }
+.cert__provider { margin: 4px 0 0; font-size: 14px; color: var(--muted); }

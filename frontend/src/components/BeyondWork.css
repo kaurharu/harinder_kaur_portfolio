@@ -1,0 +1,41 @@
+.beyond { border-top: 1px solid var(--border); }
+
+.beyond__grid {
+  max-width: 880px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 32px;
+}
+
+.polaroid {
+  margin: 0;
+  padding: 12px 12px 18px;
+  background: #F4F1EA;
+  color: #141A2A;
+  border-radius: 6px;
+  transform: rotate(var(--tilt));
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.polaroid:hover,
+.polaroid:focus-visible {
+  transform: rotate(0deg) translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, .45);
+  outline: none;
+}
+
+.polaroid__photo {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center 25%;
+  border-radius: 3px;
+  background: #D9D3C4;
+}
+
+.polaroid__caption { margin-top: 12px; }
+.polaroid__caption strong { font-family: var(--font-head); font-size: 18px; display: block; }
+.polaroid__caption span { display: block; font-size: 14px; color: #3E4558; opacity: .75; transition: opacity .25s; }
+.polaroid:hover .polaroid__caption span,
+.polaroid:focus-visible .polaroid__caption span { opacity: 1; }

@@ -6,6 +6,8 @@ import Education from '../components/Education.jsx'
 import Experience from '../components/Experience.jsx'
 import Skills from '../components/Skills.jsx'
 import Projects from '../components/Projects.jsx'
+import Certifications from '../components/Certifications.jsx'
+import BeyondWork from '../components/BeyondWork.jsx'
 
 export default function HomePage() {
   return (
@@ -18,6 +20,8 @@ export default function HomePage() {
         <Experience items={content.experience} />
         <Skills groups={content.skills} />
         <Projects items={content.projects} earlier={content.earlierProjects} />
+        <Certifications items={content.certifications} />
+        <BeyondWork items={content.beyondWork} />
       </main>
     </>
   )
