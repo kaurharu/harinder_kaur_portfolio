@@ -1,0 +1,187 @@
+{
+  "_howTo": "type 'fixed' uses date MM-DD every year. type 'yearly' uses the dates table: add next year's start and end dates each December. Set enabled to false to hide a day.",
+  "days": [
+    {
+      "id": "newyear",
+      "type": "fixed",
+      "date": "01-01",
+      "enabled": true,
+      "label": "1 January",
+      "title": "Happy New Year!",
+      "message": "Wishing you a happy, healthy and successful year ahead.",
+      "photo": ""
+    },
+    {
+      "id": "wedding-anniversary",
+      "type": "fixed",
+      "date": "02-07",
+      "enabled": true,
+      "label": "7 February · my wedding anniversary",
+      "title": "Hey! Today is my wedding anniversary!",
+      "message": "Thank you for visiting on such a happy day.",
+      "photo": ""
+    },
+    {
+      "id": "valentines",
+      "type": "fixed",
+      "date": "02-14",
+      "enabled": true,
+      "label": "14 February",
+      "title": "Happy Valentine's Day!",
+      "message": "Spread a little extra kindness today.",
+      "photo": ""
+    },
+    {
+      "id": "science",
+      "type": "fixed",
+      "date": "02-28",
+      "enabled": true,
+      "label": "National Science Day",
+      "title": "Happy National Science Day!",
+      "message": "Celebrating curiosity and the joy of discovery.",
+      "photo": ""
+    },
+    {
+      "id": "womens",
+      "type": "fixed",
+      "date": "03-08",
+      "enabled": true,
+      "label": "8 March",
+      "title": "Happy International Women's Day!",
+      "message": "Celebrating the strength and achievements of women everywhere.",
+      "photo": ""
+    },
+    {
+      "id": "birthday",
+      "type": "fixed",
+      "date": "03-09",
+      "enabled": true,
+      "label": "9 March · my birthday",
+      "title": "Hi! It's my birthday today!",
+      "message": "Thanks for stopping by on my special day. Would you like to send me a wish?",
+      "photo": "/photos/harinder-round.png",
+      "wish": true
+    },
+    {
+      "id": "pi",
+      "type": "fixed",
+      "date": "03-14",
+      "enabled": true,
+      "label": "14 March",
+      "title": "Happy Pi Day!",
+      "message": "3.14159… a little maths makes every day better.",
+      "photo": ""
+    },
+    {
+      "id": "siblings",
+      "type": "fixed",
+      "date": "04-10",
+      "enabled": true,
+      "label": "10 April",
+      "title": "Happy Siblings Day!",
+      "message": "Here's to the people who know us best.",
+      "photo": ""
+    },
+    {
+      "id": "marriage-anniversary",
+      "type": "fixed",
+      "date": "04-15",
+      "enabled": true,
+      "label": "15 April · my marriage anniversary",
+      "title": "Hey! Today is my marriage anniversary!",
+      "message": "Celebrating love and togetherness. Thank you for stopping by today.",
+      "photo": ""
+    },
+    {
+      "id": "earth",
+      "type": "fixed",
+      "date": "04-22",
+      "enabled": true,
+      "label": "22 April",
+      "title": "Happy Earth Day!",
+      "message": "Small actions add up. Let's care for our planet.",
+      "photo": ""
+    },
+    {
+      "id": "environment",
+      "type": "fixed",
+      "date": "06-05",
+      "enabled": true,
+      "label": "5 June",
+      "title": "Happy World Environment Day!",
+      "message": "Let's protect the only home we have.",
+      "photo": ""
+    },
+    {
+      "id": "moon",
+      "type": "fixed",
+      "date": "07-20",
+      "enabled": true,
+      "label": "20 July",
+      "title": "Happy Moon Landing Day!",
+      "message": "One small step that inspired the world.",
+      "photo": ""
+    },
+    {
+      "id": "friendship",
+      "type": "fixed",
+      "date": "07-30",
+      "enabled": true,
+      "label": "30 July",
+      "title": "Happy International Friendship Day!",
+      "message": "Thank you to every friend who makes life brighter.",
+      "photo": ""
+    },
+    {
+      "id": "teachers-india",
+      "type": "fixed",
+      "date": "09-05",
+      "enabled": true,
+      "label": "Teachers' Day (India)",
+      "title": "Happy Teachers' Day!",
+      "message": "A big thank you to every teacher who inspires.",
+      "photo": ""
+    },
+    {
+      "id": "engineers",
+      "type": "fixed",
+      "date": "09-15",
+      "enabled": true,
+      "label": "Engineers' Day",
+      "title": "Happy Engineers' Day!",
+      "message": "Celebrating the people who build our world.",
+      "photo": ""
+    },
+    {
+      "id": "maths",
+      "type": "fixed",
+      "date": "12-22",
+      "enabled": true,
+      "label": "National Mathematics Day",
+      "title": "Happy National Mathematics Day!",
+      "message": "Celebrating the discovery of zero, the number that changed everything.",
+      "photo": ""
+    },
+    {
+      "id": "christmas",
+      "type": "fixed",
+      "date": "12-25",
+      "enabled": true,
+      "label": "25 December",
+      "title": "Merry Christmas!",
+      "message": "Wishing you peace, joy and time with loved ones.",
+      "photo": ""
+    },
+    {
+      "id": "diwali",
+      "type": "yearly",
+      "dates": {},
+      "enabled": true,
+      "label": "festival of lights",
+      "title": "Happy Diwali!",
+      "message": "Wishing you and your family light, joy and prosperity.",
+      "photo": "/photos/festivals.jpg",
+      "accent": "#FBBF24"
+    }
+  ]
+}
