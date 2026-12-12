@@ -1,0 +1,9 @@
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 20px;
+}
+
+.skill-group { padding: 22px; height: 100%; }
+.skill-group__name { font-size: 17px; font-weight: 600; margin-bottom: 14px; }
+.skill-group__tags { display: flex; flex-wrap: wrap; gap: 8px; }

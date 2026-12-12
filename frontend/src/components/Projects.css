@@ -1,0 +1,15 @@
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
+  gap: 20px;
+}
+
+.project { padding: 28px; display: flex; flex-direction: column; gap: 10px; height: 100%; }
+.project__meta { margin: 0; font-size: 13px; color: var(--accent-2); }
+.project__name { font-size: 22px; font-weight: 600; }
+.project__desc { margin: 0; font-size: 15px; color: var(--text-soft); }
+.project__tech { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.project__tag { padding: 4px 10px; border-radius: 6px; border: 1px solid var(--chip-border); font-size: 12px; color: #D6DEEA; }
+
+.projects__earlier { margin: 28px 0 0; font-size: 15px; color: var(--muted); }
+.projects__earlier strong { color: var(--text-soft); }

@@ -4,6 +4,8 @@ import Hero from '../components/Hero.jsx'
 import About from '../components/About.jsx'
 import Education from '../components/Education.jsx'
 import Experience from '../components/Experience.jsx'
+import Skills from '../components/Skills.jsx'
+import Projects from '../components/Projects.jsx'
 
 export default function HomePage() {
   return (
@@ -14,6 +16,8 @@ export default function HomePage() {
         <About about={content.about} />
         <Education items={content.education} />
         <Experience items={content.experience} />
+        <Skills groups={content.skills} />
+        <Projects items={content.projects} earlier={content.earlierProjects} />
       </main>
     </>
   )
