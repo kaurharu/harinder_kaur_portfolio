@@ -1,0 +1,7 @@
+.about { padding-bottom: 88px; scroll-margin-top: 90px; }
+.about__inner { padding-top: 40px; border-top: 1px solid var(--border); }
+.about__title { font-size: 32px; line-height: 1.15; margin-bottom: 16px; }
+.about__text { margin: 0 0 14px; font-size: 17px; color: var(--text-soft); max-width: 900px; }
+.about__languages { margin-top: 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.about__label { font-size: 13px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); margin-right: 4px; }
+.about__chip { padding: 6px 14px; border-radius: 999px; background: var(--chip); border: 1px solid var(--chip-border); font-size: 14px; }
