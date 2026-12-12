@@ -2,6 +2,8 @@ import content from '../content/content.json'
 import Header from '../components/Header.jsx'
 import Hero from '../components/Hero.jsx'
 import About from '../components/About.jsx'
+import Education from '../components/Education.jsx'
+import Experience from '../components/Experience.jsx'
 
 export default function HomePage() {
   return (
@@ -10,6 +12,8 @@ export default function HomePage() {
       <main>
         <Hero profile={content.profile} />
         <About about={content.about} />
+        <Education items={content.education} />
+        <Experience items={content.experience} />
       </main>
     </>
   )

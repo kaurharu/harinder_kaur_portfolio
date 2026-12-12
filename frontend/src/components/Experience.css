@@ -1,0 +1,14 @@
+.jobs { display: flex; flex-direction: column; gap: 16px; }
+
+.job {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  padding: 24px 28px;
+}
+
+.job__dates { flex: 0 0 200px; margin: 0; padding-top: 4px; font-size: 13px; color: var(--muted); }
+.job__body { flex: 1 1 420px; min-width: 0; }
+.job__title { font-size: 20px; font-weight: 600; }
+.job__org { margin: 2px 0 0; font-size: 15px; color: var(--accent); }
+.job__duties { margin: 10px 0 0; font-size: 15px; color: var(--text-soft); }
