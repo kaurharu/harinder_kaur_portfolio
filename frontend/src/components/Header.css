@@ -1,0 +1,58 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.header__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.header__name {
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 18px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.header__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  font-size: 14px;
+  color: var(--text-soft);
+}
+
+.header__links a { color: var(--text-soft); }
+.header__links a:hover { color: var(--accent); }
+
+.header__menu-btn {
+  display: none;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 10px;
+  border: 1px solid var(--chip-border);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Phones: links hide behind a Menu button (FR-44) */
+@media (max-width: 767px) {
+  .header__menu-btn { display: inline-flex; align-items: center; }
+  .header__links { display: none; width: 100%; flex-direction: column; gap: 4px; }
+  .header__links--open { display: flex; }
+  .header__links a { padding: 10px 0; }
+}
