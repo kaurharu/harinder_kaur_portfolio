@@ -1,0 +1,70 @@
+{
+  "profile": {
+    "name": "Harinder Kaur",
+    "title": "Web Developer | Tester | Teacher | Business Analyst | QA",
+    "tagline": "Aspiring full-stack developer who brings testing, planning and clear communication to every stage of building software.",
+    "photo": "/photos/harinder-round.png",
+    "cv": "/cv/Harinder-Kaur-CV.pdf"
+  },
+  "about": {
+    "paragraphs": [
+      "My background combines a Bachelor of Technology in Computer Science, a Master of Information Technology (Software Development), and current work in User Acceptance Testing, regression testing and knowledge base writing. I am working towards becoming a full-stack developer with strong testing and planning skills.",
+      "Outside work, I am an ENFJ-A: organised, logical and always hungry for knowledge. I care about our planet and try to contribute wherever I can."
+    ],
+    "languages": ["English", "Hindi", "Punjabi"]
+  },
+  "education": [
+    { "dates": "Nov 2025 – Present · expected Jan 2027", "title": "Professional Year", "place": "Performance Education, Brisbane" },
+    { "dates": "Feb 2025 – Jan 2026", "title": "Graduate Diploma of Early Childhood Education", "place": "Southern Cross University" },
+    { "dates": "Nov 2022 – Oct 2024", "title": "Master of Information Technology (Software Development)", "place": "Southern Cross University, Gold Coast" },
+    { "dates": "Aug 2015 – May 2019", "title": "Bachelor of Technology (Computer Science)", "place": "Haryana Engineering College (Kurukshetra University), Haryana, India" },
+    { "dates": "2015", "title": "Class 12", "place": "S.D. Public School, Jagadhri, India" },
+    { "dates": "2013", "title": "Class 10", "place": "Anand Public School, Yamuna Nagar, India" }
+  ],
+  "experience": [
+    { "dates": "Nov 2026 – Present", "title": "UAT and Web Development Intern", "org": "Polymorphic Solutions Pty Ltd, Brisbane", "duties": "User acceptance testing, regression and confirmation testing, bug reporting, and writing knowledge base content." },
+    { "dates": "Nov 2025 – Nov 2026", "title": "Early Childhood Teacher", "org": "Guardian Childcare & Education, Ipswich", "duties": "Room leader: managed the team, assigned duties, ran regular meetings and recorded minutes. Planned programs, communicated with stakeholders and kept documentation up to date." },
+    { "dates": "May 2025 – Oct 2025", "title": "Lead Educator", "org": "Bright Future, Park Ridge", "duties": "Room leader responsible for documentation, record keeping and planning daily programs." },
+    { "dates": "Oct 2024 – May 2025", "title": "Student Counsellor", "org": "Yale Migration, Brisbane", "duties": "Face-to-face counselling, client handling, document management, answering calls, and scheduling and organising client meetings." },
+    { "dates": "Apr 2024 – Oct 2024", "title": "Gatehouse Security and Office Administration", "org": "Primary Connect + Metcash", "duties": "Gatehouse security, office administration and document maintenance." },
+    { "dates": "2022 – 2024", "title": "Customer service and security roles", "org": "Including Noodle Box and Café 63", "duties": "" },
+    { "dates": "Aug 2020 – Jan 2022", "title": "Founder and Teacher", "org": "Visa Buddy, India", "duties": "" },
+    { "dates": "Jun 2019 – Oct 2019", "title": "Junior Web Developer", "org": "Daffodils Software Solutions Pvt. Ltd., Hisar, India", "duties": "" }
+  ],
+  "skills": [
+    { "name": "Programming and web", "items": ["Java", "JavaScript", "PHP", "C", "C++", "HTML", "CSS", "jQuery"] },
+    { "name": "AI", "items": ["AI-assisted development", "Prompt engineering", "Knowledge base content for AI search"] },
+    { "name": "Databases", "items": ["MySQL", "PostgreSQL"] },
+    { "name": "Testing and quality", "items": ["User Acceptance Testing (UAT)", "Regression testing", "Confirmation testing", "Bug reporting"] },
+    { "name": "Tools and platforms", "items": ["GitHub", "Jira", "Confluence", "Docker", "Microsoft Azure", "Cisco Packet Tracer", "Unity", "Microsoft Office"] },
+    { "name": "Business analysis and planning", "items": ["Requirements gathering", "SRS writing", "Business to IT translation", "Project planning", "Agile", "SDLC"] },
+    { "name": "Support and administration", "items": ["Ticketing and help desk", "Administration", "Knowledge base writing", "Documentation management"] },
+    { "name": "Professional", "items": ["Stakeholder communication", "Team leadership", "Meetings and minutes", "Presentation skills", "Problem solving", "Quick learner", "Confident", "Positive attitude"] }
+  ],
+  "projects": [
+    { "meta": "Dec 2026 · this website", "name": "Harinder_Kaur's_Website", "desc": "My professional website and online CV, built end to end through the SDLC.", "tech": ["React", "Node.js", "PostgreSQL", "Docker"] },
+    { "meta": "Sep 2024 · team lead", "name": "University Library App and API", "desc": "A library app and API, delivered as team lead.", "tech": ["Java", "MySQL", "GitHub", "Jira", "Confluence"] },
+    { "meta": "Nov 2022", "name": "Food & Beverage Management System", "desc": "A management system planned and tracked with Agile methods.", "tech": ["Jira", "Confluence", "Agile"] },
+    { "meta": "University project", "name": "AR University Interface", "desc": "An augmented reality interface for the university.", "tech": ["Unity"] }
+  ],
+  "earlierProjects": "Bar Code Scanner (Java, MySQL); Hotel Management System, Event Management System, Notice Board and College Networking Site (PHP, HTML, CSS, JavaScript, MySQL).",
+  "certifications": [
+    { "status": "In progress", "name": "ISTQB certification", "provider": "Software testing" },
+    { "status": "June 2018", "name": "PHP Web Development", "provider": "Netmax Software Solution, Chandigarh" },
+    { "status": "June 2017", "name": "Java Software Development", "provider": "Netmax Software Solution, Chandigarh" }
+  ],
+  "beyondWork": [
+    { "title": "Art", "photo": "/photos/art.jpg", "alt": "Harinder drawing with coloured pencils", "line": "Painting and drawing reset my mind." },
+    { "title": "Reading", "photo": "/photos/reading.jpg", "alt": "Harinder reading a book outdoors", "line": "A good book is my favourite way to learn something new." },
+    { "title": "Festivals", "photo": "/photos/festivals.jpg", "alt": "Harinder holding a diya at Diwali", "line": "I love celebrating festivals with joy." },
+    { "title": "Cooking", "photo": "/photos/cooking.jpg", "alt": "Harinder making laddoos in the kitchen", "line": "Sometimes I cook, especially for festivals." },
+    { "title": "Dance", "photo": "/photos/dance.jpg", "alt": "Harinder dancing on stage", "line": "Dancing is how I celebrate and unwind." },
+    { "title": "History, politics and world news", "photo": "/photos/knowledge.jpg", "alt": "Harinder working through maths problems", "line": "I follow history, politics and current affairs around the globe. Maths and science are my favourite subjects, and I have a real hunger for knowledge." }
+  ],
+  "contact": {
+    "intro": "I'm eager to keep learning, gain more professional experience and excel as a full-stack developer with strong testing and planning skills.",
+    "email": "harinder031998kaur@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/harinder-kaur-727535231/",
+    "github": "https://github.com/kaurharu"
+  }
+}
