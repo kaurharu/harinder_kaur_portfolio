@@ -1,0 +1,47 @@
+.employer-form { display: flex; flex-direction: column; gap: 28px; }
+
+.form-group { margin: 0; padding: 28px; display: flex; flex-direction: column; gap: 20px; }
+.form-group--purple { border-color: var(--accent-2); }
+.form-group legend { padding: 0 8px; font-family: var(--font-head); font-size: 20px; font-weight: 600; }
+
+.field { display: flex; flex-direction: column; gap: 8px; font-size: 15px; }
+.field p { margin: 0; }
+.field--small { font-size: 14px; color: var(--muted); }
+.field-row { display: flex; flex-wrap: wrap; gap: 18px; }
+.field-row .field { flex: 1 1 240px; }
+
+.employer-form input[type=text],
+.employer-form input[type=email],
+.employer-form input[type=url],
+.employer-form textarea {
+  width: 100%;
+  background: var(--bg);
+  border: 1px solid var(--chip-border);
+  border-radius: 10px;
+  color: var(--text);
+  font: inherit;
+  font-size: 15px;
+  padding: 12px 14px;
+}
+
+.employer-form input:focus,
+.employer-form textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.employer-form [aria-invalid="true"] { border-color: #F87171; }
+
+.ticks { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+.tick { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border: 1px solid var(--chip-border); border-radius: 10px; font-size: 14px; color: #D6DEEA; cursor: pointer; }
+.tick input { width: 18px; height: 18px; accent-color: var(--accent); }
+.tick--big { border: 0; padding: 0; font-size: 16px; color: var(--text); }
+.tick--big input { accent-color: var(--accent-2); }
+
+.form-note { margin: 0; font-size: 14px; color: var(--accent-2); }
+.form-note--error { color: #FCA5A5; }
+
+.form-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+.form-privacy { flex: 1 1 420px; margin: 0; font-size: 13px; color: var(--muted); }
+.form-footer .btn { font: inherit; font-weight: 600; cursor: pointer; }
+.form-footer .btn:disabled { opacity: .45; cursor: not-allowed; }
+
+.form-thanks { padding: 32px; }
+.form-thanks h2 { font-size: 28px; margin-bottom: 8px; }
+.form-thanks p { color: var(--text-soft); }
