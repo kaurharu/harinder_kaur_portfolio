@@ -1,5 +1,5 @@
-import { motion, useReducedMotion } from 'motion/react'
 import { useEffect, useState } from 'react'
+import { motion, useReducedMotion } from 'motion/react'
 import { Link } from 'react-router'
 import './Hero.css'
 
@@ -39,7 +39,8 @@ export default function Hero({ profile }) {
         <p className="mono hero__hello">Hello, I'm</p>
         <h1 className="hero__name">{profile.name}</h1>
         <p className="mono hero__title" aria-label={profile.title}>
-          {typed}<span className="hero__cursor" aria-hidden="true">|</span>
+          {typed}
+          {typed.length < profile.title.length && <span className="hero__cursor" aria-hidden="true">|</span>}
         </p>
         <p className="hero__tagline">{profile.tagline}</p>
 
