@@ -8,6 +8,8 @@
 .project__meta { margin: 0; font-size: 13px; color: var(--accent-2); }
 .project__name { font-size: 22px; font-weight: 600; }
 .project__desc { margin: 0; font-size: 15px; color: var(--text-soft); }
+.project__link { align-self: flex-start; font-size: 14px; font-weight: 600; color: var(--accent); }
+.project__link:hover { text-decoration: underline; }
 .project__tech { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
 .project__tag { padding: 4px 10px; border-radius: 6px; border: 1px solid var(--chip-border); font-size: 12px; color: #D6DEEA; }
 

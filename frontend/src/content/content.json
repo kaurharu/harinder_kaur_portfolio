@@ -9,7 +9,7 @@
   "about": {
     "paragraphs": [
       "My background combines a Bachelor of Technology in Computer Science, a Master of Information Technology (Software Development), and current work in User Acceptance Testing, regression testing and knowledge base writing. I am working towards becoming a full-stack developer with strong testing and planning skills.",
-      "Outside work, I am an ENFJ-A: organised, logical and always hungry for knowledge. I believe in sustainable development and strive to make a positive difference in the world wherever I can."
+      "Outside work, I am an ENFJ-A: organised, logical and always hungry for knowledge. I care about our planet and try to contribute wherever I can."
     ],
     "languages": [
       "English",
@@ -116,7 +116,7 @@
     {
       "name": "AI",
       "items": [
-        "AI-assisted development",
+        "AI-assisted development with Claude",
         "Prompt engineering",
         "Knowledge base content for AI search"
       ]
@@ -185,6 +185,17 @@
     }
   ],
   "projects": [
+    {
+      "meta": "Dec 2026 · live",
+      "name": "Drivora",
+      "desc": "A Transport Contractor Management System (TCMS) with role-based dashboards for admins, contractors and drivers, covering contractor accounts, trucks, drivers and shifts.",
+      "tech": [
+        "React",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "link": "https://drivora-a-tcms.vercel.app"
+    },
     {
       "meta": "Dec 2026 · this website",
       "name": "Harinder_Kaur's_Website",
